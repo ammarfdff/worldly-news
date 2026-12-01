@@ -1,0 +1,6 @@
+export const messages = {
+  en: { home:"Home", world:"World", politics:"Politics", business:"Business", technology:"Technology", science:"Science", climate:"Climate", culture:"Culture", sports:"Sports", latest:"Latest stories", live:"Live news", signIn:"Sign in", submit:"Submit a story", editor:"Journalist desk", admin:"Admin dashboard", readMore:"Read story", search:"Search headlines", breaking:"BREAKING NEWS", tagline:"A wider view of what's happening" },
+  hi: { home:"होम", world:"विश्व", politics:"राजनीति", business:"व्यापार", technology:"तकनीक", science:"विज्ञान", climate:"जलवायु", culture:"संस्कृति", sports:"खेल", latest:"ताज़ा खबरें", live:"लाइव समाचार", signIn:"साइन इन", submit:"समाचार भेजें", editor:"पत्रकार डेस्क", admin:"प्रशासन डैशबोर्ड", readMore:"पूरी खबर पढ़ें", search:"खबरें खोजें", breaking:"बड़ी खबर", tagline:"दुनिया की घटनाओं पर व्यापक नज़र" },
+  gu: { home:"હોમ", world:"વિશ્વ", politics:"રાજકારણ", business:"વ્યવસાય", technology:"ટેકનોલોજી", science:"વિજ્ઞાન", climate:"આબોહવા", culture:"સંસ્કૃતિ", sports:"રમતગમત", latest:"તાજા સમાચાર", live:"લાઇવ સમાચાર", signIn:"સાઇન ઇન", submit:"સમાચાર મોકલો", editor:"પત્રકાર ડેસ્ક", admin:"એડમિન ડેશબોર્ડ", readMore:"સમાચાર વાંચો", search:"સમાચાર શોધો", breaking:"તાજા સમાચાર", tagline:"દુનિયામાં શું બની રહ્યું છે તેનો વ્યાપક દૃષ્ટિકોણ" }
+} as const;
+export type Locale = keyof typeof messages;
